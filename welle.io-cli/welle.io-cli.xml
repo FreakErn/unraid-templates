@@ -13,7 +13,7 @@
   <Category>MediaServer:Music</Category>
   <WebUI>http://[IP]:[PORT:8000]</WebUI>
   <TemplateURL/>
-  <Icon>https://www.welle.io/assets/img/favicon-32x32.png</Icon>
+  <Icon>https://raw.githubusercontent.com/FreakErn/unraid-templates/main/images/welle.io-cli-icon.png</Icon>
   <ExtraParams/>
   <PostArgs>-F rtl_sdr -w 8000</PostArgs>
   <CPUset/>
